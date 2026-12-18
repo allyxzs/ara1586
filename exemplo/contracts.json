@@ -1,0 +1,54 @@
+{
+  "contracts": [
+    {
+      "label": "FitCenter annual",
+      "monthly": 129,
+      "months_total": 12,
+      "months_used": 5,
+      "cancellation_fee": 258,
+      "notice_days": 30,
+      "auto_renew": true,
+      "freeze_months": 1
+    },
+    {
+      "label": "Yoga studio",
+      "monthly": 180,
+      "months_total": 6,
+      "months_used": 4,
+      "cancellation_fee": 90,
+      "notice_days": 15,
+      "auto_renew": false,
+      "freeze_months": 0
+    },
+    {
+      "label": "Language course",
+      "monthly": 349,
+      "months_total": 18,
+      "months_used": 3,
+      "cancellation_fee": 1047,
+      "notice_days": 60,
+      "auto_renew": true,
+      "freeze_months": 2
+    },
+    {
+      "label": "Pool club",
+      "monthly": 210,
+      "months_total": 12,
+      "months_used": 11,
+      "cancellation_fee": 210,
+      "notice_days": 30,
+      "auto_renew": false,
+      "freeze_months": 0
+    },
+    {
+      "label": "Online fitness app",
+      "monthly": 49,
+      "months_total": 12,
+      "months_used": 2,
+      "cancellation_fee": 0,
+      "notice_days": 0,
+      "auto_renew": true,
+      "freeze_months": 0
+    }
+  ]
+}
